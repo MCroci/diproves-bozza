@@ -1,0 +1,15 @@
+<svg id="Button-search" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="Enabled">
+    <g id="Button_-_Icon_-_Search_-_System_Icon" data-name="Button - Icon - Search - System Icon">
+      <g id="Enabled-2" data-name="Enabled">
+        <g id="Square">
+          <rect id="Enabled-3" data-name="Enabled" width="40" height="40" rx="4" fill="#002f56"/>
+        </g>
+        <g id="Icon_Search" data-name="Icon Search" transform="translate(8 8)">
+          <rect id="bound" width="24" height="24" fill="none"/>
+          <path id="Tracciato_402" data-name="Tracciato 402" d="M922.3-1402.421h-.908l-.316-.313a7.4,7.4,0,0,0,1.793-4.832,7.433,7.433,0,0,0-7.433-7.433,7.433,7.433,0,0,0-7.433,7.433,7.433,7.433,0,0,0,7.433,7.433,7.4,7.4,0,0,0,4.831-1.791l.316.313v.906l5.715,5.707,1.7-1.7-5.7-5.718Zm-6.863,0a5.145,5.145,0,0,1-5.146-5.146,5.145,5.145,0,0,1,5.146-5.146,5.146,5.146,0,0,1,5.146,5.146,5.145,5.145,0,0,1-5.146,5.146Z" transform="translate(-906 1417)" fill="#fff" fill-rule="evenodd"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

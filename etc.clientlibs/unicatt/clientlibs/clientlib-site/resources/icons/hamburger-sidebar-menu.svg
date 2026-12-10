@@ -1,0 +1,24 @@
+<svg id="Raggruppa_85495" data-name="Raggruppa 85495" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Tracciato_452" data-name="Tracciato 452" d="M0-9H16v-2H0Z" transform="translate(0 11)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Tracciato_454" data-name="Tracciato 454" d="M0,0H16V-2H0Z" transform="translate(0 2)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Raggruppa_3338" data-name="Raggruppa 3338">
+    <rect id="Rettangolo_64" data-name="Rettangolo 64" width="24" height="24" fill="#4a4a4a" opacity="0"/>
+  </g>
+  <g id="Raggruppa_3561" data-name="Raggruppa 3561" transform="translate(0.04 8)">
+    <g id="Raggruppa_3561-2" data-name="Raggruppa 3561" transform="translate(3.93 3)" clip-path="url(#clip-path)">
+      <path id="Tracciato_451" data-name="Tracciato 451" d="M-1-12H16.6v4H-1Z" transform="translate(0.2 11)" fill="#002e55"/>
+    </g>
+    <g id="Raggruppa_85496" data-name="Raggruppa 85496" transform="translate(3.93 -2)" clip-path="url(#clip-path)">
+      <path id="Tracciato_46009" data-name="Tracciato 46009" d="M-1-12H16.6v4H-1Z" transform="translate(0.2 11)" fill="#002e55"/>
+    </g>
+    <g id="Raggruppa_3562" data-name="Raggruppa 3562" transform="translate(3.93 8)" clip-path="url(#clip-path-3)">
+      <path id="Tracciato_453" data-name="Tracciato 453" d="M-1-3H16.6V1H-1Z" transform="translate(0.2 2)" fill="#002e55"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_1200" data-name="Path 1200" d="M31.6-806H44.4a1.578,1.578,0,0,1,1.6,1.556v10.889A1.578,1.578,0,0,1,44.4-792H31.6a1.578,1.578,0,0,1-1.6-1.556v-10.889A1.578,1.578,0,0,1,31.6-806Z" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_1202" data-name="Path 1202" d="M35-796a1,1,0,0,0,1-1,1,1,0,0,0-1-1,1,1,0,0,0-1,1A1,1,0,0,0,35-796Z" transform="translate(-34 798)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_4970" data-name="Group 4970" transform="translate(-60 -3019)">
+    <rect id="Rectangle_192" data-name="Rectangle 192" width="24" height="24" transform="translate(60 3019)" fill="#4a4a4a" opacity="0"/>
+    <g id="Group_4965" data-name="Group 4965" transform="translate(-21 5)">
+      <g id="Group_4964" data-name="Group 4964">
+        <g id="Group_4880" data-name="Group 4880" transform="translate(55 3825)" clip-path="url(#clip-path)">
+          <g id="Group_4879" data-name="Group 4879" transform="translate(30 -806)">
+            <path id="Path_1199" data-name="Path 1199" d="M1.6,0H14.4A1.578,1.578,0,0,1,16,1.556V12.444A1.578,1.578,0,0,1,14.4,14H1.6A1.578,1.578,0,0,1,0,12.444V1.556A1.578,1.578,0,0,1,1.6,0Z" transform="translate(0 0)" fill="none" stroke="#002e55" stroke-miterlimit="5" stroke-width="3"/>
+          </g>
+        </g>
+        <g id="Group_4881" data-name="Group 4881" transform="translate(88 3025)" clip-path="url(#clip-path-2)">
+          <path id="Path_1201" data-name="Path 1201" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4961" data-name="Group 4961" transform="translate(88 3029)" clip-path="url(#clip-path-2)">
+          <path id="Path_1279" data-name="Path 1279" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4958" data-name="Group 4958" transform="translate(92 3025)" clip-path="url(#clip-path-2)">
+          <path id="Path_1273" data-name="Path 1273" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4962" data-name="Group 4962" transform="translate(92 3029)" clip-path="url(#clip-path-2)">
+          <path id="Path_1281" data-name="Path 1281" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4959" data-name="Group 4959" transform="translate(96 3025)" clip-path="url(#clip-path-2)">
+          <path id="Path_1275" data-name="Path 1275" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4960" data-name="Group 4960" transform="translate(96 3029)" clip-path="url(#clip-path-2)">
+          <path id="Path_1277" data-name="Path 1277" d="M33-799h4v4H33Z" transform="translate(-34 798)" fill="#002e55"/>
+        </g>
+        <g id="Group_4888" data-name="Group 4888" transform="translate(95.5 3022) rotate(-90)">
+          <path id="Path_1214" data-name="Path 1214" d="M0,.5H3" transform="translate(0 0)" fill="none" stroke="#002e55" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_4963" data-name="Group 4963" transform="translate(89.5 3022) rotate(-90)">
+          <path id="Path_1214-2" data-name="Path 1214" d="M0,.5H3" transform="translate(0 0)" fill="none" stroke="#002e55" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_4889" data-name="Group 4889" transform="translate(86 3022.5)">
+          <path id="Path_1215" data-name="Path 1215" d="M0,.5H14" transform="translate(0 0)" fill="none" stroke="#002e55" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

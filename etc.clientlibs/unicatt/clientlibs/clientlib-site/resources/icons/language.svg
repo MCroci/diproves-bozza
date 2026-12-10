@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_667" data-name="Path 667" d="M37.5-50A7.5,7.5,0,0,0,30-42.5,7.5,7.5,0,0,0,37.5-35,7.5,7.5,0,0,0,45-42.5,7.509,7.509,0,0,0,37.5-50Zm5.924,6.75H41.956a10.4,10.4,0,0,0-1.073-4.2A5.988,5.988,0,0,1,43.424-43.25ZM36.75-48.255v5.005H34.542C34.709-45.782,35.682-47.639,36.75-48.255Zm0,6.505v5.005c-1.068-.617-2.041-2.474-2.208-5.005Zm1.5,5.005V-41.75h2.208C40.291-39.218,39.318-37.361,38.25-36.745Zm0-6.505v-5.005c1.068.617,2.041,2.474,2.208,5.005Zm-4.133-4.2a10.4,10.4,0,0,0-1.073,4.2H31.576a5.988,5.988,0,0,1,2.541-4.2Zm-2.541,5.7h1.468a10.4,10.4,0,0,0,1.073,4.2A5.988,5.988,0,0,1,31.576-41.75Zm9.307,4.2a10.4,10.4,0,0,0,1.073-4.2h1.468A5.988,5.988,0,0,1,40.883-37.551Z" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_3681" data-name="Group 3681" transform="translate(-535 -80)">
+    <rect id="Rectangle_192" data-name="Rectangle 192" width="24" height="24" transform="translate(535 80)" fill="#4a4a4a" opacity="0"/>
+    <g id="Group_3682" data-name="Group 3682" transform="translate(510 134)" clip-path="url(#clip-path)">
+      <path id="Path_666" data-name="Path 666" d="M29-51H45.5v16.5H29Z" transform="translate(0.25 0.25)" fill="#002e55"/>
+    </g>
+  </g>
+</svg>

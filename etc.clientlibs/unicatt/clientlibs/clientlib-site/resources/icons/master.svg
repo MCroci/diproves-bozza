@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18.844" height="18.793" viewBox="0 0 18.844 18.793">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Tracciato_1246" data-name="Tracciato 1246" d="M33.744-832.509,35.19-829l3.468-5.493c.1.005.207.016.312.016.125,0,.246-.012.37-.019L42.81-829l1.445-3.509L48-832.945l-3.331-5.31a6.255,6.255,0,0,0,.513-2.484A6.244,6.244,0,0,0,38.969-847a6.244,6.244,0,0,0-6.212,6.261,6.261,6.261,0,0,0,.536,2.533L30-832.945ZM46.03-833.8l-2.518.293-.972,2.36-2.009-3.543a6.228,6.228,0,0,0,3.576-2.538Zm-7.061-12.131a5.174,5.174,0,0,1,5.148,5.189,5.174,5.174,0,0,1-5.148,5.188,5.174,5.174,0,0,1-5.148-5.188A5.174,5.174,0,0,1,38.969-845.927Zm-5.107,8.744a6.222,6.222,0,0,0,3.6,2.511l-2,3.53-.973-2.36-2.518-.293Z" transform="translate(-30 847)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Tracciato_1272" data-name="Tracciato 1272" d="M38.94-838.643a2.753,2.753,0,0,0,2.75-2.75,2.753,2.753,0,0,0-2.75-2.75,2.753,2.753,0,0,0-2.75,2.75A2.753,2.753,0,0,0,38.94-838.643Z" transform="translate(-36.19 844.143)" fill="#193458"/>
+    </clipPath>
+  </defs>
+  <g id="Raggruppa_4947" data-name="Raggruppa 4947" transform="translate(-1.578 -1.75)">
+    <g id="Raggruppa_4944" data-name="Raggruppa 4944" transform="translate(-651 -3006)">
+      <g id="Raggruppa_4919" data-name="Raggruppa 4919" transform="translate(653 3008)" clip-path="url(#clip-path)">
+        <path id="Tracciato_1245" data-name="Tracciato 1245" d="M29-848H48.8v19.8H29Z" transform="translate(-29.9 847.1)" fill="#002e55"/>
+      </g>
+      <g id="Raggruppa_4920" data-name="Raggruppa 4920" transform="translate(653 3008)">
+        <path id="Tracciato_1192" data-name="Tracciato 1192" d="M3.744,14.491,5.19,18l3.468-5.493c.1.005.207.016.312.016.125,0,.246-.012.37-.019L12.81,18l1.445-3.509L18,14.055l-3.331-5.31A6.223,6.223,0,1,0,2.758,6.261a6.261,6.261,0,0,0,.536,2.533L0,14.055ZM16.03,13.2l-2.518.293-.972,2.36-2.009-3.543a6.228,6.228,0,0,0,3.576-2.538ZM8.969,1.073A5.189,5.189,0,1,1,3.822,6.262,5.174,5.174,0,0,1,8.969,1.073ZM3.862,9.817a6.222,6.222,0,0,0,3.6,2.511l-2,3.53L4.487,13.5,1.969,13.2Z" fill="none" stroke="#002e55" stroke-width="0.5"/>
+      </g>
+      <g id="Raggruppa_4946" data-name="Raggruppa 4946" transform="translate(659.19 3011.5)" clip-path="url(#clip-path-2)">
+        <g id="Raggruppa_4945" data-name="Raggruppa 4945">
+          <path id="Tracciato_1271" data-name="Tracciato 1271" d="M2.75,5.5A2.75,2.75,0,1,0,0,2.75,2.753,2.753,0,0,0,2.75,5.5Z" fill="#193458"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

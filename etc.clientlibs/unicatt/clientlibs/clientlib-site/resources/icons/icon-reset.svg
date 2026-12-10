@@ -1,0 +1,11 @@
+<svg id="Button_-_Icon_-_Cancel_-_System_Icon" data-name="Button - Icon - Cancel - System Icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="Enabled">
+    <g id="Square" transform="translate(-6 -3)">
+      <rect id="Enabled-2" data-name="Enabled" width="40" height="40" transform="translate(6 3)" fill="none"/>
+    </g>
+    <g id="Ico_Cancel" data-name="Ico Cancel" transform="translate(8 8)">
+      <path id="Path_3343" data-name="Path 3343" d="M0,0H24V24H0Z" fill="none" opacity="0.87"/>
+      <path id="Unione_407" data-name="Unione 407" d="M0,10A10,10,0,1,1,10,20,10,10,0,0,1,0,10Zm2,0a8,8,0,1,0,8-8A8,8,0,0,0,2,10Zm8,1.412L6.41,15,5,13.586,8.588,10,5,6.408,6.41,5,10,8.591,13.588,5,15,6.408,11.412,10,15,13.586,13.588,15Z" transform="translate(2 2)" fill="#002f56"/>
+    </g>
+  </g>
+</svg>

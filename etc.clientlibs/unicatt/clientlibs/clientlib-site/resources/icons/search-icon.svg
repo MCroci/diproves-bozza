@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Tracciato_294" data-name="Tracciato 294" d="M1354.857-142.686h-.823l-.308-.309a6.44,6.44,0,0,0,1.645-4.32,6.672,6.672,0,0,0-6.685-6.686,6.673,6.673,0,0,0-6.686,6.686,6.673,6.673,0,0,0,6.686,6.686,6.44,6.44,0,0,0,4.32-1.646l.308.309v.823l5.143,5.143,1.543-1.543-5.143-5.143Zm-6.107-.064a4.481,4.481,0,0,1-4.5-4.5,4.481,4.481,0,0,1,4.5-4.5,4.481,4.481,0,0,1,4.5,4.5,4.481,4.481,0,0,1-4.5,4.5Z" transform="translate(-1342 154)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Tracciato_293" data-name="Tracciato 293" d="M-315,3468H1540V-598H-315Z" transform="translate(315 598)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Raggruppa_3432" data-name="Raggruppa 3432" clip-path="url(#clip-path)">
+    <g id="Raggruppa_3431" data-name="Raggruppa 3431" transform="translate(-1657 -444)" clip-path="url(#clip-path-2)">
+      <path id="Tracciato_292" data-name="Tracciato 292" d="M1341-155h20v20h-20Z" transform="translate(315 598)" fill="#002e55"/>
+    </g>
+  </g>
+</svg>
