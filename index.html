@@ -85,8 +85,8 @@ for(const k of ["a","b"]){
   });
 }
 let busy=null;
-function fit(){ // "vista computer": lay the page out 1280px wide and shrink it into the half
-  for(const k of ["a","b"]){const box=$("f"+k), s=$("desk").checked?Math.min(1,box.clientWidth/1280):1, st=F[k].style;
+function fit(){ // "vista computer": lay the page out 1440px wide (below that the site puts the side menu above the text) and shrink it into the half
+  for(const k of ["a","b"]){const box=$("f"+k), s=$("desk").checked?Math.min(1,box.clientWidth/1440):1, st=F[k].style;
     if(!box.clientWidth)continue; st.width=box.clientWidth/s+"px"; st.height=box.clientHeight/s+"px"; st.transform="scale("+s+")";}
 }
 $("desk").onchange=fit; addEventListener("resize",fit);
