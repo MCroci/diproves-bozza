@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1b2a41" stroke-width="2"><circle cx="12" cy="12" r="10"/><text x="12" y="16" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1b2a41" stroke="none">in</text></svg>
+<svg id="Raggruppa_3421" data-name="Raggruppa 3421" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Tracciato_282" data-name="Tracciato 282" d="M92-32a16,16,0,0,1,16,16A16,16,0,0,1,92,0,16,16,0,0,1,76-16,16,16,0,0,1,92-32Z" transform="translate(-75.999 31.998)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Tracciato_281" data-name="Tracciato 281" d="M-792,1011H2110V-2418H-792Z" transform="translate(792 2418)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Tracciato_285" data-name="Tracciato 285" d="M85.015-10H88.01V-20H85.015ZM96.682-20.342a4.492,4.492,0,0,0-3.676,1.7v-1.392H90V-10h3.006v-5.424a2.379,2.379,0,0,1,2.362-2.265c1.313,0,1.637,1.118,1.637,2.237V-10H100v-5.674c0-3.942-1.863-4.668-3.317-4.668ZM86.5-20.995A1.5,1.5,0,0,0,88-22.5,1.5,1.5,0,0,0,86.5-24,1.5,1.5,0,0,0,85-22.5,1.5,1.5,0,0,0,86.5-20.995Z" transform="translate(-84.999 23.998)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g id="Raggruppa_3413" data-name="Raggruppa 3413" clip-path="url(#clip-path)">
+    <g id="Raggruppa_3412" data-name="Raggruppa 3412" transform="translate(-867.999 -2386.002)" clip-path="url(#clip-path-2)">
+      <path id="Tracciato_280" data-name="Tracciato 280" d="M75-33h34V1H75Z" transform="translate(792 2418)" fill="#0d76a7"/>
+    </g>
+  </g>
+  <g id="Raggruppa_3415" data-name="Raggruppa 3415" transform="translate(9 8)" clip-path="url(#clip-path-3)">
+    <g id="Raggruppa_3414" data-name="Raggruppa 3414" transform="translate(-876.999 -2394.002)" clip-path="url(#clip-path-2)">
+      <path id="Tracciato_283" data-name="Tracciato 283" d="M84-25h17V-9H84Z" transform="translate(792 2418)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
